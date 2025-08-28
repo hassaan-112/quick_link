@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "407032588106",
+    "project_id": "getxtest-9c183",
+    "storage_bucket": "getxtest-9c183.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407032588106:android:714d9a7256cd7cf27f83b3",
+        "android_client_info": {
+          "package_name": "com.example.quick_link"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzL4UjGxrgV161odutoJD4YY1ex3h1xT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
